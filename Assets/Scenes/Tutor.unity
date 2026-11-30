@@ -390,6 +390,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 79986737}
   m_CullTransparentMesh: 1
+--- !u!1 &89062588 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4817035368171906838, guid: 6b6e9f818e971064f8d3ea55403a681d, type: 3}
+  m_PrefabInstance: {fileID: 1203163036}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &138774464 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 854629325496502236, guid: 49fa2517dc65b15408e9ac7947f4aa82, type: 3}
@@ -406,6 +411,20 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 205892568483097406, guid: 6b6e9f818e971064f8d3ea55403a681d, type: 3}
   m_PrefabInstance: {fileID: 1203163036}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &242612773
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 89062588}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1fc89c44ec008240817be8d0c11c922, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyShooter
+  firePointRight: {fileID: 670467740}
+  projectilePrefab: {fileID: 4635410834265858020, guid: 1ef0a0236f7e9e6418f4fc71d969d540, type: 3}
 --- !u!1001 &246410815
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1246,6 +1265,37 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AbillityImageController
   playerMovement: {fileID: 1288692607}
   dashAbillityImage: {fileID: 305811945}
+--- !u!1 &670467739
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 670467740}
+  m_Layer: 0
+  m_Name: FirePoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &670467740
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 670467739}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.78, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 242612772}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &852119072
 GameObject:
   m_ObjectHideFlags: 0
@@ -1748,7 +1798,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 205892568483097406, guid: 6b6e9f818e971064f8d3ea55403a681d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.73
+      value: -4.87
       objectReference: {fileID: 0}
     - target: {fileID: 205892568483097406, guid: 6b6e9f818e971064f8d3ea55403a681d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1788,8 +1838,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 205892568483097406, guid: 6b6e9f818e971064f8d3ea55403a681d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 670467740}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4817035368171906838, guid: 6b6e9f818e971064f8d3ea55403a681d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 242612773}
   m_SourcePrefab: {fileID: 100100000, guid: 6b6e9f818e971064f8d3ea55403a681d, type: 3}
 --- !u!114 &1288692607 stripped
 MonoBehaviour:
