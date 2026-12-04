@@ -8,5 +8,12 @@ public class Projectile : MonoBehaviour
     {
         projectileRB.linearVelocity = new Vector2(dir* projectileSpeed, 0);
     }
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        if(other.CompareTag("Player"))
+        {
+            
+        }
+    }
 
 }
