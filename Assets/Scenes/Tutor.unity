@@ -425,6 +425,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShooter
   firePointRight: {fileID: 670467740}
   projectilePrefab: {fileID: 4635410834265858020, guid: 1ef0a0236f7e9e6418f4fc71d969d540, type: 3}
+  player: {fileID: 435734132}
+  viewDistance: 4
+  attackSpeed: 2
 --- !u!1001 &246410815
 PrefabInstance:
   m_ObjectHideFlags: 0

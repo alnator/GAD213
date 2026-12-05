@@ -12,7 +12,12 @@ public class Projectile : MonoBehaviour
     {
         if(other.CompareTag("Player"))
         {
-            
+            PlayerRespawn playerRespawn = other.GetComponent<PlayerRespawn>();
+            playerRespawn.DeadRespawn();
+            Destroy(gameObject);            
+        }   if(other.gameObject.layer == LayerMask.NameToLayer("Ground"))
+        {
+            Destroy(gameObject);
         }
     }
 

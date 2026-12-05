@@ -4,7 +4,7 @@ public class Enemy : MonoBehaviour
 {
     void OnTriggerEnter2D(Collider2D other)
     {
-        Debug.Log("me worked");
+        
         if(!other.gameObject.CompareTag("Player"))
         {
             return;
