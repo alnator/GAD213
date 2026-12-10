@@ -170,4 +170,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   projectileRB: {fileID: 8972537516924358577}
-  projectileSpeed: 6
+  projectileSpeed: 4
