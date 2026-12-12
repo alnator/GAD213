@@ -56,8 +56,10 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private Volume slowMotionVolume;
     [SerializeField] private float fadeSpeed = 0.5f;
     [SerializeField] AbillityImageController abillityImageController;
-
     private float targetWeight;
+    private float parryEndTime;
+    [SerializeField] private float parryDuration = 0.15f;
+
 
     private void Awake()
     {
@@ -126,6 +128,10 @@ public class PlayerMovement : MonoBehaviour
         if (Input.GetKey(KeyCode.D)) moveInput += 1f;
         isMoving = moveInput != 0f;
         animator.SetBool("isMoving", isMoving);
+        if(Input.GetKeyDown(KeyCode.F))
+        {
+            parryEndTime = Time.time + parryDuration;
+        }
 
 
         if (Input.GetKeyDown(KeyCode.Space))
@@ -309,5 +315,11 @@ public class PlayerMovement : MonoBehaviour
     public int AmountOfDashes()
     {
         return amountOfDashes;
+    }
+    public bool IsParrying()
+    {
+        Debug.Log("imparrying");
+        return Time.time < parryEndTime;
+        
     }
 }
